@@ -1,10 +1,27 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz”
 #PLAYLIST:TV Es Radio adasok
 
-
+#EXTINF:-1 tvg-id="Duna.hu" tvg-logo="" group-title="Magyar TV",Duna
+https://gradetv.net:443/api/s/Duna.hu:SD:5871.m3u8?via=grade
+#EXTINF:-1 tvg-id="DunaWorld.hu" tvg-logo="" group-title="Magyar TV",Duna World
+https://gradetv.net:443/api/s/DunaWorld.hu:SD:5873.m3u8?via=grade
+#EXTINF:-1 tvg-id="M1.hu" tvg-logo="" group-title="Magyar TV",M1
+https://gradetv.net:443/api/s/M1.hu:SD:8787.m3u8?via=grade
+#EXTINF:-1 tvg-id="M2.hu" tvg-logo="" group-title="Magyar TV",M2
+https://gradetv.net:443/api/s/M2.hu:SD:8792.m3u8?via=grad
+#EXTINF:-1 tvg-id="M4Sport.hu" tvg-logo="" group-title="Magyar TV",M4 Sport
+https://gradetv.net:443/api/s/M4Sport.hu:SD:8795.m3u8?via=grade
+#EXTINF:-1 tvg-id="M5.hu" tvg-logo="" group-title="Magyar TV",M5
+https://gradetv.net:443/api/s/M5.hu:SD:8797.m3u8?via=grade
+#EXTINF:-1 tvg-id="Galaxy4.hu" tvg-logo="" group-title="Magyar TV",Galaxy 4
+https://gradetv.net:443/api/s/Galaxy4.hu:SD:6806.m3u8?via=grade
+#EXTINF:-1 tvg-id="Film4.hu" tvg-logo="" group-title="Magyar TV",Film 4
+https://gradetv.net:443/api/s/Film4.hu:SD:6487.m3u8?via=grade
 #EXTINF:-1 tvg-id="tv2.hu" tvg-logo="" group-title="Magyar TV",TV2
 https://cdn.mediaklikk.org:2082/tv2_2ITMxEzNxEzM.m3u8
 #EXTINF:-1 tvg-id="rtl.hu" tvg-logo="" group-title="Magyar TV",RTL
+https://cdn.mediaklikk.org:2082/rtl_2ITMxEzNxEzM.m3u8
+#EXTINF:-1 tvg-id="max4.hu" tvg-logo="" group-title="Magyar TV",Max 4
 https://cdn.mediaklikk.org:2082/rtl_2ITMxEzNxEzM.m3u8
 #EXTINF:-1 tvg-id="HIR.TV.hu" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="Magyar TV",Hir TV
 https://video11.videa.hu/static/live/8.2966061.2530409.1.5.590.590/index.m3u8
