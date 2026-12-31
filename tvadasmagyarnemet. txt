@@ -1,6 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz”
 #PLAYLIST:TV Es Radio adasok
 
+
+#EXTINF:-1 tvg-id="tv2.hu" tvg-logo="" group-title="Magyar TV",TV2
+https://cdn.mediaklikk.org:2082/tv2_2ITMxEzNxEzM.m3u8
+#EXTINF:-1 tvg-id="rtl.hu" tvg-logo="" group-title="Magyar TV",RTL
+https://cdn.mediaklikk.org:2082/rtl_2ITMxEzNxEzM.m3u8
 #EXTINF:-1 tvg-id="HIR.TV.hu" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="Magyar TV",Hir TV
 https://video11.videa.hu/static/live/8.2966061.2530409.1.5.590.590/index.m3u8
 #EXTINF:-1 tvg-id="EuroNews.TV.hu" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.vO5uyCj0s33v4SXC1wxpigHaDt?pid=Api&P=0&h=220" group-title="Magyar TV",Euro News
